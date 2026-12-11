@@ -1,0 +1,15 @@
+node_modules/
+dunya-durursa/kareler/
+dunya-durursa/data.js
+dunya-durursa/parca_*.js
+dunya-durursa/cikti/goruntu.mp4
+dunya-durursa/cikti/ses_miks.wav
+dunya-durursa/ses/*.json
+dunya-durursa/ses/ahmet.*
+dunya-durursa/ses/kadir.mp3
+dunya-durursa/ses/kadir2.mp3
+dunya-durursa/ses/sfx_log.txt
+dunya-durursa/cikti/*.mp4
+dunya-durursa/cikti/*.wav
+dunya-durursa/v1/zamanlama.json
+!dunya-durursa/ses/kadir3.json
